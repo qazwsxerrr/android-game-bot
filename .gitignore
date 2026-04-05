@@ -1,0 +1,10 @@
+.venv/
+.conda/
+.codex/
+.idea/
+__pycache__/
+*.pyc
+*.apk
+
+artifacts/
+问题.txt
