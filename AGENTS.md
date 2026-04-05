@@ -9,7 +9,7 @@
 - 用“截图锚点/模板 + UI shell + 少量运行时日志”推进游戏自动化
 
 代码使用方法、运行命令、环境变量、产物目录统一维护在
-[DEVELOPMENT_PROGRESS.md](/mnt/d/ai_code/ai_vibecode/android-game-bot/DEVELOPMENT_PROGRESS.md)。
+[README.md](/mnt/d/ai_code/ai_vibecode/android-game-bot/README.md)。
 
 ## Codex 要求
 
@@ -41,4 +41,4 @@
 - 当前重点副本链路是三境轮询：海神之境 > 罗刹之境 > 天使之境。
 - 当前文档分工：
   - [AGENTS.md](/mnt/d/ai_code/ai_vibecode/android-game-bot/AGENTS.md)：只描述 Codex 工作约束与注意事项
-  - [DEVELOPMENT_PROGRESS.md](/mnt/d/ai_code/ai_vibecode/android-game-bot/DEVELOPMENT_PROGRESS.md)：记录开发进度、运行方式与代码使用说明
+  - [README.md](/mnt/d/ai_code/ai_vibecode/android-game-bot/README.md)：记录开发进度、运行方式与代码使用说明
